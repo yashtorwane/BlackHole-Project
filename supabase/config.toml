@@ -1,0 +1,7 @@
+project_id = "wkqncexbuquccwqlssji"
+
+[functions.ai-search]
+verify_jwt = false
+
+[functions.generate-ai-tags]
+verify_jwt = false
